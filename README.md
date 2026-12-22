@@ -2,6 +2,8 @@
 Name: Charles Kofi Yeboah Adjapong
 ID: 22492531
 
+Link: https://github.com/Cypher-56/dcit201-assignment1-java--22492531-
+
 ------------------------------------
 Output of Question 1 (Encapsulation)
 ------------------------------------
@@ -74,3 +76,24 @@ Each employee displays the correct role and pay because Java uses the actual obj
 -----------------------------------
 Output to Question 4
 -----------------------------------
+SMS | Recipient: 0248889990 | Message: Sent GHc 0.50 | Cost: 0.05
+Email | Recipient: someone@gmail.com | Message: Rejected goal | Cost: 0.00
+Invalid recipient
+Invalid recipient
+SMS | Recipient: 0123456789 | Message: I wanna wish you a Merry Chris.... | Cost: 0.15
+Total Cost: GHc 0.20
+SMS scheduled for 25th December, 2026 00:00
+Email scheduled for 25th December, 2026 00:00
+SMS scheduled for 25th December, 2026 00:00
+-----------------------------------
+Answer to Question 4
+-----------------------------------
+NotificationTest.java:24: error: Notification is abstract; cannot be instantiated
+Notification notification = new Notification("0248889990", "Hello");
+This fails because Notification is an abstract class and cannot be instantiated. Also Notification has three abstract methods which are not implemented in Notification
+
+Notification is an abstract class because all subclasses of Notification share common data and behaviour but have different implementations.
+
+Schedulable is an interface because it's an additional behavior that only specific notification types can support.
+
+I used AI to help me solve errors in my code and guide me on where I found certain codes difficult to write.
