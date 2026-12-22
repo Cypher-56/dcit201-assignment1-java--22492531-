@@ -20,4 +20,8 @@ public class CommisionEmployee extends Employee {
         return "Commission";
     }
 
+    public double getSalesTotal(){
+        return salesTotal;
+    }
+
 }
