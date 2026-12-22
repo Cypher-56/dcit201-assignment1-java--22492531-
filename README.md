@@ -2,7 +2,7 @@
 Name: Charles Kofi Yeboah Adjapong
 ID: 22492531
 
-Link: 
+Link: https://github.com/Cypher-56/dcit201-assignment1-java--22492531-
 
 ------------------------------------
 Output of Question 1 (Encapsulation)
