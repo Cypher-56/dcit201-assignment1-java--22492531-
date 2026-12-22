@@ -51,3 +51,26 @@ The final keyword prevents methods from being overridden by other classes or sub
 -----------------------------------
 Output of Question 3
 -----------------------------------
+Staff ID: 123456 | Name: Kofi | Role: Salaried| Monthly Salary: 4800.0
+Employee is on a fixed amount
+
+Staff ID: 223456 | Name: James | Role: Commission| Monthly Salary: 23850.0
+Sold GHc 800.0
+
+Staff ID: 113456 | Name: Akwasi | Role: Hourly| Monthly Salary: 9514.0
+Worked 1000.0 hours
+
+Staff ID: 456780 | Name: Farida | Role: Intern| Monthly Salary: 1200.0
+Employee is on a fixed amount
+
+Total Payroll: GHc 39364.0
+10% Bonus: GHc 480.0
+20% Bonus: GHc 960.0
+----------------------------------
+Answer to Question 3
+----------------------------------
+The overloading of calculateBonus() in the Payroll file shows compile-time polymorphism. the overriding of calculatePay() and getRole() in the different subclasses shows runtime polymorphism.
+Each employee displays the correct role and pay because Java uses the actual object's overriden methods.
+-----------------------------------
+Output to Question 4
+-----------------------------------
