@@ -25,3 +25,52 @@ If balance were public, other classes would be able to alter the balance without
 ------------------------------------
 Output of Question 2 (Inheritance)
 ------------------------------------
+Reg: GR - 3468| Capacity: 13 | Route: Amasaman
+20km fare: 20.5
+Reg: GX - 1234| Capacity: 4A/C: true
+20km fare: 84.0
+Reg: GC - 5678| Capacity: 40 | Company Name: CX Holdings
+20km fare: 36.0
+Reg: FV - 0086| Capacity: 28 | Company Name: Damson AS | Wi-Fi:true
+20km fare: 68.25
+------------------------------------
+Answer to question 2
+------------------------------------
+                                  Vehicle
+                                      |
+   -----------------------------------------------------------------------
+      |                                |                                  |
+   Trotro                        IntercityBus                            Taxi
+                                       |
+                                      VipBus
+Taxi.java:25: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public final String getRegistrationNumber(){
+                        ^
+  overridden method is final
+The final keyword prevents methods from being overridden by other classes or subclasses.
+-----------------------------------
+Output of Question 3
+-----------------------------------
+Staff ID: 123456 | Name: Kofi | Role: Salaried| Monthly Salary: 4800.0
+Employee is on a fixed amount
+
+Staff ID: 223456 | Name: James | Role: Commission| Monthly Salary: 23850.0
+Sold GHc 800.0
+
+Staff ID: 113456 | Name: Akwasi | Role: Hourly| Monthly Salary: 9514.0
+Worked 1000.0 hours
+
+Staff ID: 456780 | Name: Farida | Role: Intern| Monthly Salary: 1200.0
+Employee is on a fixed amount
+
+Total Payroll: GHc 39364.0
+10% Bonus: GHc 480.0
+20% Bonus: GHc 960.0
+----------------------------------
+Answer to Question 3
+----------------------------------
+The overloading of calculateBonus() in the Payroll file shows compile-time polymorphism. the overriding of calculatePay() and getRole() in the different subclasses shows runtime polymorphism.
+Each employee displays the correct role and pay because Java uses the actual object's overriden methods.
+-----------------------------------
+Output to Question 4
+-----------------------------------
